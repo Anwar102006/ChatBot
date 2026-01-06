@@ -1,0 +1,6 @@
+google-generativeai
+streamlit
+faiss-cpu
+sentence-transformers
+PyPDF2
+numpy
